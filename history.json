@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**shinyhunters cracked the fbi's inbox**",
     "**cold chain chaos**",
     "**email gateway writes malware**",
     "**credentials leaked in 27 seconds**",
@@ -49,10 +48,10 @@
     "**juniper's backdoor just opened**",
     "2026-11-27-1",
     "**juniper's backdoor just got public**",
-    "2026-11-28-1"
+    "2026-11-28-1",
+    "**tokens are backdoors.**"
   ],
   "links": [
-    "",
     "https://www.bleepingcomputer.com/news/security/cyberattack-shuts-down-refrigerators-at-french-supermarkets/",
     "",
     "",
@@ -101,9 +100,10 @@
     "https://www.securityweek.com/critical-juniper-session",
     "https://www.securityweek.com/critical-juniper-session",
     "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-    "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/"
+    "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
+    "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/"
   ],
-  "last_updated": "2026-11-28 11:42:50",
+  "last_updated": "2026-11-29 10:52:28",
   "posts": [
     {
       "id": "urn:li:ugcPost:7524767071063203840",

@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**cold chain chaos**",
     "**email gateway writes malware**",
     "**credentials leaked in 27 seconds**",
     "**remote support turned battlefield**",
@@ -49,10 +48,10 @@
     "2026-11-27-1",
     "**juniper's backdoor just got public**",
     "2026-11-28-1",
-    "**tokens are backdoors.**"
+    "**tokens are backdoors.**",
+    "2026-11-29-1"
   ],
   "links": [
-    "https://www.bleepingcomputer.com/news/security/cyberattack-shuts-down-refrigerators-at-french-supermarkets/",
     "",
     "",
     "",
@@ -101,9 +100,10 @@
     "https://www.securityweek.com/critical-juniper-session",
     "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
     "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
+    "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
     "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/"
   ],
-  "last_updated": "2026-11-29 10:52:28",
+  "last_updated": "2026-11-29 11:54:33",
   "posts": [
     {
       "id": "urn:li:ugcPost:7524767071063203840",
@@ -221,6 +221,17 @@
       "link": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
       "content_preview": "**Juniper's backdoor just got public**  \nWithin 48\u202fhours, threat actors leveraged **CVE-2026-103406** to execute **root\u2011level commands** on dozens of ISP routers.  \nAre your network teams still treati",
       "posted_at": "2026-11-28 11:42:50",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7532773997995012096",
+      "title": "2026-11-29-1",
+      "link": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+      "content_preview": "**Tokens are backdoors.**\n\nSAP\u2019s source code is gone.\n\nBillions in contracts? Compromised.\n\nThe breach hit Nov 27, 2026.\n\nAttackers stole employee GitHub tokens.\n\nThey cloned the repo.\n\nThey modified ",
+      "posted_at": "2026-11-29 11:54:33",
       "metrics": {
         "likes": 0,
         "comments": 0

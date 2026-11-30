@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**credentials leaked in 27 seconds**",
     "**remote support turned battlefield**",
     "**bankruptcy notices vanished**",
     "**backdoor slipped into seo updates**",
@@ -49,10 +48,10 @@
     "2026-11-28-1",
     "**tokens are backdoors.**",
     "2026-11-29-1",
-    "**passwords leaked. panic sets in.**"
+    "**passwords leaked. panic sets in.**",
+    "2026-11-30-1"
   ],
   "links": [
-    "",
     "",
     "",
     "https://thehackernews.com/2026/10/popular-wordpress-seo-plugin-rank-math.html",
@@ -101,9 +100,10 @@
     "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
     "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
     "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+    "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
     "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
   ],
-  "last_updated": "2026-11-30 12:07:16",
+  "last_updated": "2026-11-30 13:37:00",
   "posts": [
     {
       "id": "urn:li:ugcPost:7524767071063203840",
@@ -232,6 +232,17 @@
       "link": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
       "content_preview": "**Tokens are backdoors.**\n\nSAP\u2019s source code is gone.\n\nBillions in contracts? Compromised.\n\nThe breach hit Nov 27, 2026.\n\nAttackers stole employee GitHub tokens.\n\nThey cloned the repo.\n\nThey modified ",
       "posted_at": "2026-11-29 11:54:33",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7533162164509900800",
+      "title": "2026-11-30-1",
+      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "content_preview": "**Passwords leaked. Panic sets in.**\n\nUsers saw unknown devices. Login floods hit.\nThe **pCloud Pass** breach exposed a fatal flaw.\nPerimeter-only thinking is dead.\n\n**\u2705 THE SHIFT\u2011LEFT RECAP**\nOur **S",
+      "posted_at": "2026-11-30 13:37:00",
       "metrics": {
         "likes": 0,
         "comments": 0

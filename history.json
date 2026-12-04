@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**backdoor slipped into seo updates**",
     "**serverless turned our soc upside\u2011down**",
     "**php\u2019s silent kill switch**",
     "**encryption hit the backup vault**",
@@ -49,10 +48,10 @@
     "**passwords leaked. panic sets in.**",
     "2026-11-30-1",
     "**your serverless migration is a security nightmare.**",
-    "**prng weakness opened the floodgates**"
+    "**prng weakness opened the floodgates**",
+    "**plc control lost in seconds**"
   ],
   "links": [
-    "https://thehackernews.com/2026/10/popular-wordpress-seo-plugin-rank-math.html",
     "",
     "",
     "https://www.cisa.gov/news-events/cybersecurity-advisories/2026/10/21/ransomware-attack-2026",
@@ -101,9 +100,10 @@
     "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
     "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-03 00:55:44",
+  "last_updated": "2026-12-04 03:29:57",
   "posts": [
     {
       "id": "urn:li:ugcPost:7524767071063203840",

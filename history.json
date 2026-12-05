@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**serverless turned our soc upside\u2011down**",
     "**php\u2019s silent kill switch**",
     "**encryption hit the backup vault**",
     "**safepay's silent sweep**",
@@ -49,10 +48,10 @@
     "2026-11-30-1",
     "**your serverless migration is a security nightmare.**",
     "**prng weakness opened the floodgates**",
-    "**plc control lost in seconds**"
+    "**plc control lost in seconds**",
+    "**quantum panic is real**"
   ],
   "links": [
-    "",
     "",
     "https://www.cisa.gov/news-events/cybersecurity-advisories/2026/10/21/ransomware-attack-2026",
     "https://securityaffairs.com/201464/cyber-crime/fbi-and-cisa-warn-of-safepay-ransomware-attacks-on-600-organizations.html",
@@ -101,9 +100,10 @@
     "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
     "",
     "",
-    ""
+    "",
+    "https://securityaffairs.com/204594/security/nsa-urges-immediate-move-to-post-quantum-cryptography.html"
   ],
-  "last_updated": "2026-12-04 03:29:57",
+  "last_updated": "2026-12-05 11:03:20",
   "posts": [
     {
       "id": "urn:li:ugcPost:7524767071063203840",

@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**safepay's silent sweep**",
     "**lab orders went dark**",
     "**malware hides in checkout pages**",
     "**phishing lambda got us.**",
@@ -49,10 +48,10 @@
     "**plc control lost in seconds**",
     "**quantum panic is real**",
     "**build agents turned traitors**",
-    "**azure api creds vanished overnight**"
+    "**azure api creds vanished overnight**",
+    "**battery line halted**"
   ],
   "links": [
-    "https://securityaffairs.com/201464/cyber-crime/fbi-and-cisa-warn-of-safepay-ransomware-attacks-on-600-organizations.html",
     "",
     "https://thehackernews.com/2026/10/hackers-infect-953-online-stores-with.html",
     "",
@@ -101,9 +100,10 @@
     "",
     "https://securityaffairs.com/204594/security/nsa-urges-immediate-move-to-post-quantum-cryptography.html",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-07 11:58:17",
+  "last_updated": "2026-12-08 13:36:28",
   "posts": [
     {
       "id": "urn:li:share:7528784060236656640",

@@ -4,11 +4,18 @@ Configuration for Daily LinkedIn Post Automation
 import os
 import random
 from datetime import datetime
+from pathlib import Path
 try:
     from dotenv import load_dotenv
-    load_dotenv()
+    load_dotenv(Path(__file__).parent.parent / ".env")
 except ImportError:
-    pass
+    _env_path = Path(__file__).parent.parent / ".env"
+    if _env_path.exists():
+        for _line in _env_path.read_text(encoding="utf-8").splitlines():
+            _line = _line.strip()
+            if _line and not _line.startswith("#") and "=" in _line:
+                _k, _v = _line.split("=", 1)
+                os.environ.setdefault(_k.strip(), _v.strip().strip('"').strip("'"))
 
 from history import load_history
 

@@ -72,6 +72,46 @@ def clean_markdown_for_linkedin(text: str) -> str:
     return text.strip()
 
 
+def _enforce_linkedin_char_limit(text: str, max_chars: int = 2990) -> str:
+    """Ensure post commentary stays within LinkedIn's 3000-character limit.
+    Preserves trailing hashtags and source link when trimming.
+    """
+    if len(text) <= max_chars:
+        return text
+
+    print(f"[WARN] Post text ({len(text)} chars) exceeds LinkedIn {max_chars}-char limit. Trimming cleanly...")
+    lines = text.splitlines()
+    footer_lines = []
+    body_lines = list(lines)
+
+    # Preserve trailing hashtags and source link
+    while body_lines and (
+        not body_lines[-1].strip()
+        or body_lines[-1].strip().startswith("#")
+        or body_lines[-1].strip().startswith("🔗")
+        or body_lines[-1].strip().startswith("Source:")
+    ):
+        footer_lines.insert(0, body_lines.pop())
+
+    footer = "\n".join(footer_lines).strip()
+    body = "\n".join(body_lines).strip()
+
+    reserve = len(footer) + (2 if footer else 0) + 3  # +2 for \n\n, +3 for '...'
+    allowed_body = max_chars - reserve
+    if allowed_body < 200:
+        return text[:max_chars - 3].rstrip() + "..."
+
+    trimmed = body[:allowed_body]
+    # Cut at last newline or space to avoid mid-word truncation
+    last_break = max(trimmed.rfind("\n"), trimmed.rfind(". "), trimmed.rfind(" "))
+    if last_break > allowed_body * 0.6:
+        trimmed = trimmed[:last_break].rstrip()
+
+    if footer:
+        return f"{trimmed}...\n\n{footer}"
+    return f"{trimmed}..."
+
+
 def upload_image_to_linkedin(image_path: str) -> str:
     """Upload an image to LinkedIn and return the asset URN."""
     if not image_path or not os.path.exists(image_path):
@@ -181,13 +221,13 @@ def upload_media(media_path: str) -> str:
     return upload_image_to_linkedin(media_path)
 
 
-def post_to_linkedin(text: str, media_urn: str = "", media_title: str = "") -> dict:
+def post_to_linkedin(text: str, media_urn: str = "", media_title: str = "", dry_run: bool = False) -> dict:
     """Publish a post to LinkedIn using the REST Posts API, optionally with an image or document."""
-    if not LINKEDIN_ACCESS_TOKEN:
+    if not LINKEDIN_ACCESS_TOKEN and not dry_run:
         print("[ERROR] LINKEDIN_ACCESS_TOKEN not set")
         sys.exit(1)
 
-    if not LINKEDIN_PERSON_URN:
+    if not LINKEDIN_PERSON_URN and not dry_run:
         print("[ERROR] LINKEDIN_PERSON_URN not set (e.g., 'urn:li:person:XXXXXXXX')")
         sys.exit(1)
 
@@ -195,6 +235,7 @@ def post_to_linkedin(text: str, media_urn: str = "", media_title: str = "") -> d
 
     # Clean the markdown from the text before sending to LinkedIn
     cleaned_text = clean_markdown_for_linkedin(text)
+    cleaned_text = _enforce_linkedin_char_limit(cleaned_text)
 
     headers = {
         "Authorization": f"Bearer {LINKEDIN_ACCESS_TOKEN}",
@@ -204,7 +245,7 @@ def post_to_linkedin(text: str, media_urn: str = "", media_title: str = "") -> d
     }
 
     payload = {
-        "author": LINKEDIN_PERSON_URN,
+        "author": LINKEDIN_PERSON_URN or "urn:li:person:DRY_RUN",
         "commentary": cleaned_text,
         "visibility": "PUBLIC",
         "distribution": {
@@ -227,12 +268,26 @@ def post_to_linkedin(text: str, media_urn: str = "", media_title: str = "") -> d
         }
         print(f"[INFO] Attaching media to post: {media_urn} (title: {media_obj.get('title', 'N/A')})")
 
-    response = requests.post(url, headers=headers, json=payload)
+    if dry_run:
+        print(f"[DRY RUN] Would POST to {url} ({len(cleaned_text)} chars)")
+        return {"id": "dry-run-id"}
+
+    response = requests.post(url, headers=headers, json=payload, timeout=30)
 
     if response.status_code == 201:
         post_id = response.headers.get("x-restli-id", "unknown")
         print(f"[SUCCESS] Post published to LinkedIn! (ID: {post_id})")
         return {"id": post_id}
+    elif response.status_code == 401:
+        error_msg = (
+            f"LinkedIn API returned 401 (Access Token Expired/Invalid): {response.text[:400]}\n"
+            "ACTION REQUIRED: LinkedIn OAuth tokens expire every 60 days. "
+            "Run `python scripts/get_linkedin_id.py` locally to re-authenticate, "
+            "then update `LINKEDIN_ACCESS_TOKEN` in GitHub Secrets and `linkedin_credentials.json`."
+        )
+        print(f"[ERROR] {error_msg}")
+        _send_failure_alert(error_msg)
+        sys.exit(1)
     else:
         error_msg = f"LinkedIn API returned {response.status_code}: {response.text[:400]}"
         print(f"[ERROR] {error_msg}")
@@ -367,6 +422,8 @@ def main():
                         help="Post even if status is pending (auto-post after timeout)")
     parser.add_argument("--exact-time", default="",
                         help="Exact posting time in IST (e.g., '15:00' or '23:11')")
+    parser.add_argument("--dry-run", action="store_true",
+                        help="Validate and build payload without posting or modifying post status")
     args = parser.parse_args()
 
     if args.check_status:
@@ -429,7 +486,7 @@ def main():
                     print(f"[WARN] Media file not found: {media_path}")
                     media_path = ""
 
-        if media_path and os.path.exists(media_path):
+        if media_path and os.path.exists(media_path) and not args.dry_run:
             media_urn = upload_media(media_path)
 
         # Extract title for document attachment
@@ -441,7 +498,11 @@ def main():
 
         # Post to LinkedIn
         print(f"[INFO] Publishing post {filename} to LinkedIn...")
-        result = post_to_linkedin(post_text, media_urn=media_urn, media_title=doc_title)
+        result = post_to_linkedin(post_text, media_urn=media_urn, media_title=doc_title, dry_run=args.dry_run)
+
+        if args.dry_run:
+            print(f"[DRY RUN] Skipping status update and history write for {filename}.")
+            continue
 
         # Update status
         update_post_status(filename, "posted")

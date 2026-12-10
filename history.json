@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**malware hides in checkout pages**",
     "**phishing lambda got us.**",
     "**lambda privilege chaos**",
     "**wallets whisper secrets**",
@@ -49,10 +48,10 @@
     "**build agents turned traitors**",
     "**azure api creds vanished overnight**",
     "**battery line halted**",
-    "**lambda breach unlocked**"
+    "**lambda breach unlocked**",
+    "**nemesis hits .net hard.**"
   ],
   "links": [
-    "https://thehackernews.com/2026/10/hackers-infect-953-online-stores-with.html",
     "",
     "",
     "",
@@ -101,9 +100,10 @@
     "",
     "",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-09 15:19:37",
+  "last_updated": "2026-12-10 17:09:40",
   "posts": [
     {
       "id": "urn:li:share:7528784060236656640",

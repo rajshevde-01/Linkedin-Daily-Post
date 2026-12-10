@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**phishing lambda got us.**",
     "**lambda privilege chaos**",
     "**wallets whisper secrets**",
     "**$6.43\u202fb vanished overnight**",
@@ -49,10 +48,10 @@
     "**azure api creds vanished overnight**",
     "**battery line halted**",
     "**lambda breach unlocked**",
-    "**nemesis hits .net hard.**"
+    "**nemesis hits .net hard.**",
+    "2026-12-10-1"
   ],
   "links": [
-    "",
     "",
     "",
     "https://thehackernews.com/2026/11/fbi-links-north-koreas-tradertraitor-to.html",
@@ -101,9 +100,10 @@
     "",
     "",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-10 17:09:40",
+  "last_updated": "2026-12-10 18:06:33",
   "posts": [
     {
       "id": "urn:li:share:7528784060236656640",
@@ -232,6 +232,17 @@
       "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
       "content_preview": "**Passwords leaked. Panic sets in.**\n\nUsers saw unknown devices. Login floods hit.\nThe **pCloud Pass** breach exposed a fatal flaw.\nPerimeter-only thinking is dead.\n\n**\u2705 THE SHIFT\u2011LEFT RECAP**\nOur **S",
       "posted_at": "2026-11-30 13:37:00",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7536853881176199168",
+      "title": "2026-12-10-1",
+      "link": "",
+      "content_preview": "**Nemesis hits .NET hard.**\n\n2,200 hosts breached. **CVE-2026-142748** is live.\n\n**\u26a0\ufe0f TECHNICAL RADIANCE**\n\n**NemesIIS** is an RCE in the ASP.NET request\u2011validation pipeline. It bypasses auth via a cr",
+      "posted_at": "2026-12-10 18:06:33",
       "metrics": {
         "likes": 0,
         "comments": 0

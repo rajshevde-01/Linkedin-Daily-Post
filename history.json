@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**lambda privilege chaos**",
     "**wallets whisper secrets**",
     "**$6.43\u202fb vanished overnight**",
     "**tv boxes became botnet launchpads**",
@@ -49,10 +48,10 @@
     "**battery line halted**",
     "**lambda breach unlocked**",
     "**nemesis hits .net hard.**",
-    "2026-12-10-1"
+    "2026-12-10-1",
+    "**zero-trust failed in 27 minutes.**"
   ],
   "links": [
-    "",
     "",
     "https://thehackernews.com/2026/11/fbi-links-north-koreas-tradertraitor-to.html",
     "",
@@ -101,9 +100,10 @@
     "",
     "",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-10 18:06:33",
+  "last_updated": "2026-12-11 18:34:20",
   "posts": [
     {
       "id": "urn:li:share:7528784060236656640",

@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**$6.43\u202fb vanished overnight**",
     "**tv boxes became botnet launchpads**",
     "**supercomputers turned crypto farms**",
     "**migration misstep opened a backdoor**",
@@ -49,10 +48,10 @@
     "**nemesis hits .net hard.**",
     "2026-12-10-1",
     "**zero-trust failed in 27 minutes.**",
-    "2026-12-11-1"
+    "2026-12-11-1",
+    "**vite's silent escape**"
   ],
   "links": [
-    "https://thehackernews.com/2026/11/fbi-links-north-koreas-tradertraitor-to.html",
     "",
     "",
     "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/",
@@ -101,9 +100,10 @@
     "",
     "",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-11 19:30:20",
+  "last_updated": "2026-12-12 17:13:10",
   "posts": [
     {
       "id": "urn:li:share:7528784060236656640",

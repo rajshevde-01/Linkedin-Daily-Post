@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**tv boxes became botnet launchpads**",
     "**supercomputers turned crypto farms**",
     "**migration misstep opened a backdoor**",
     "**gpt-6 just ripped open 1,029 bugs**",
@@ -49,10 +48,10 @@
     "2026-12-10-1",
     "**zero-trust failed in 27 minutes.**",
     "2026-12-11-1",
-    "**vite's silent escape**"
+    "**vite's silent escape**",
+    "2026-12-12-1"
   ],
   "links": [
-    "",
     "",
     "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/",
     "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html",
@@ -101,9 +100,10 @@
     "",
     "",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-12 17:13:10",
+  "last_updated": "2026-12-12 18:08:24",
   "posts": [
     {
       "id": "urn:li:share:7528784060236656640",
@@ -254,6 +254,17 @@
       "link": "",
       "content_preview": "**Zero-trust failed in 27 minutes.**\n\nGlobalRetail bled **3.4 million** records. **12\u202fTB** of proprietary data hit the dark web. The clock stopped at **27\u202fminutes**.\n\nHow? An unpatched **CVE\u20112026\u20111234",
       "posted_at": "2026-12-11 19:30:20",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7537579121246248960",
+      "title": "2026-12-12-1",
+      "link": "",
+      "content_preview": "**Vite's silent escape**  \nCISA just added **CVE\u20112026\u2011140097** to its KEV catalog, confirming active exploitation that can inject arbitrary scripts into Vite\u2011powered sites.  \nAre your shift\u2011left pipel",
+      "posted_at": "2026-12-12 18:08:24",
       "metrics": {
         "likes": 0,
         "comments": 0

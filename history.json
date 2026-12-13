@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**supercomputers turned crypto farms**",
     "**migration misstep opened a backdoor**",
     "**gpt-6 just ripped open 1,029 bugs**",
     "2026-11-07-1",
@@ -49,10 +48,10 @@
     "**zero-trust failed in 27 minutes.**",
     "2026-12-11-1",
     "**vite's silent escape**",
-    "2026-12-12-1"
+    "2026-12-12-1",
+    "**vite\u2019s latest bug bites supply chain**"
   ],
   "links": [
-    "",
     "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/",
     "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html",
     "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html",
@@ -101,9 +100,10 @@
     "",
     "",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-12 18:08:24",
+  "last_updated": "2026-12-13 16:30:05",
   "posts": [
     {
       "id": "urn:li:share:7528784060236656640",

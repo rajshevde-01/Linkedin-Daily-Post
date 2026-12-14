@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**gpt-6 just ripped open 1,029 bugs**",
     "2026-11-07-1",
     "**cloud assets vanished overnight**",
     "**cold chain sabotage**",
@@ -49,10 +48,10 @@
     "**vite's silent escape**",
     "2026-12-12-1",
     "**vite\u2019s latest bug bites supply chain**",
-    "2026-12-13-1"
+    "2026-12-13-1",
+    "**serverless sold us a myth**"
   ],
   "links": [
-    "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html",
     "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html",
     "",
     "",
@@ -101,9 +100,10 @@
     "",
     "",
     "",
-    ""
+    "",
+    "https://www.verizon.com/business/resources/reports/dbir/2024/"
   ],
-  "last_updated": "2026-12-13 17:37:42",
+  "last_updated": "2026-12-14 17:52:36",
   "posts": [
     {
       "id": "urn:li:share:7528784060236656640",

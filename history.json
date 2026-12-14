@@ -1,6 +1,5 @@
 {
   "titles": [
-    "2026-11-07-1",
     "**cloud assets vanished overnight**",
     "**cold chain sabotage**",
     "**shipping data vanished overnight**",
@@ -49,10 +48,10 @@
     "2026-12-12-1",
     "**vite\u2019s latest bug bites supply chain**",
     "2026-12-13-1",
-    "**serverless sold us a myth**"
+    "**serverless sold us a myth**",
+    "2026-12-14-1"
   ],
   "links": [
-    "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html",
     "",
     "",
     "",
@@ -101,9 +100,10 @@
     "",
     "",
     "",
+    "https://www.verizon.com/business/resources/reports/dbir/2024/",
     "https://www.verizon.com/business/resources/reports/dbir/2024/"
   ],
-  "last_updated": "2026-12-14 17:52:36",
+  "last_updated": "2026-12-14 19:10:24",
   "posts": [
     {
       "id": "urn:li:share:7528784060236656640",
@@ -276,6 +276,17 @@
       "link": "",
       "content_preview": "**Vite\u2019s latest bug bites supply chain**  \nCISA just flagged **CVE\u20112026\u2011140097** as actively exploited, giving attackers a trivial path to inject malicious code into front\u2011end bundles.  \nHow many of o",
       "posted_at": "2026-12-13 17:37:42",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7538319498425237504",
+      "title": "2026-12-14-1",
+      "link": "https://www.verizon.com/business/resources/reports/dbir/2024/",
+      "content_preview": "**Serverless sold us a myth**  \nOur projected OPEX drops 42\u202f% while vendor API churn rose 17\u202f% in Q3.  \nCan our SOC analysts outsmart the human factor when the platform itself is a black box?  \n\n**\u2705 T",
+      "posted_at": "2026-12-14 19:10:24",
       "metrics": {
         "likes": 0,
         "comments": 0

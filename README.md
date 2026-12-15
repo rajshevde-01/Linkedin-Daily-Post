@@ -259,7 +259,7 @@ knowledge/
 <!-- STATS_START -->
 | Metric | Value |
 |--------|-------|
-| 🗓️ Last Updated | 2026-12-14 |
+| 🗓️ Last Updated | 2026-12-15 |
 | 📝 Total Posts | 17 |
 | 👍 Total Likes | 0 |
 | 💬 Total Comments | 0 |

@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**cloud assets vanished overnight**",
     "**cold chain sabotage**",
     "**shipping data vanished overnight**",
     "**phishing payload hit 4.2\u202fmillion**",
@@ -49,10 +48,10 @@
     "**vite\u2019s latest bug bites supply chain**",
     "2026-12-13-1",
     "**serverless sold us a myth**",
-    "2026-12-14-1"
+    "2026-12-14-1",
+    "**floods turned phishing weapon**"
   ],
   "links": [
-    "",
     "",
     "",
     "",
@@ -101,9 +100,10 @@
     "",
     "",
     "https://www.verizon.com/business/resources/reports/dbir/2024/",
-    "https://www.verizon.com/business/resources/reports/dbir/2024/"
+    "https://www.verizon.com/business/resources/reports/dbir/2024/",
+    ""
   ],
-  "last_updated": "2026-12-14 19:10:24",
+  "last_updated": "2026-12-15 22:02:02",
   "posts": [
     {
       "id": "urn:li:share:7528784060236656640",

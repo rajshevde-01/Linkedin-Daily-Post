@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**cold chain sabotage**",
     "**shipping data vanished overnight**",
     "**phishing payload hit 4.2\u202fmillion**",
     "**wallets shipped with spying chips**",
@@ -49,10 +48,10 @@
     "2026-12-13-1",
     "**serverless sold us a myth**",
     "2026-12-14-1",
-    "**floods turned phishing weapon**"
+    "**floods turned phishing weapon**",
+    "2026-12-16-1"
   ],
   "links": [
-    "",
     "",
     "",
     "https://thehackernews.com/2026/11/trezor-confirms-hidden-hardware.html",
@@ -101,9 +100,10 @@
     "",
     "https://www.verizon.com/business/resources/reports/dbir/2024/",
     "https://www.verizon.com/business/resources/reports/dbir/2024/",
+    "",
     ""
   ],
-  "last_updated": "2026-12-15 22:02:02",
+  "last_updated": "2026-12-15 23:01:37",
   "posts": [
     {
       "id": "urn:li:share:7528784060236656640",
@@ -287,6 +287,17 @@
       "link": "https://www.verizon.com/business/resources/reports/dbir/2024/",
       "content_preview": "**Serverless sold us a myth**  \nOur projected OPEX drops 42\u202f% while vendor API churn rose 17\u202f% in Q3.  \nCan our SOC analysts outsmart the human factor when the platform itself is a black box?  \n\n**\u2705 T",
       "posted_at": "2026-12-14 19:10:24",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7538740076999213056",
+      "title": "2026-12-16-1",
+      "link": "",
+      "content_preview": "**Floods turned phishing weapon**\n\nThe disaster-driven campaign dropped the **Sliver** C2 implant into Tibetan NGOs.  \nNot a typo.  \nNot a drill.  \nReal malware.  \nReal victims.\n\n**\u26a0\ufe0f THREAT OVERVIEW*",
+      "posted_at": "2026-12-15 23:01:37",
       "metrics": {
         "likes": 0,
         "comments": 0

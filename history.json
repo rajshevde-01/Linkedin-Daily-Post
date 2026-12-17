@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**phishing payload hit 4.2\u202fmillion**",
     "**wallets shipped with spying chips**",
     "**autonomous ransomware bots are real**",
     "**ransomware talks cost us minutes**",
@@ -49,10 +48,10 @@
     "2026-12-14-1",
     "**floods turned phishing weapon**",
     "2026-12-16-1",
-    "**phantom cfo calls echo worldwide**"
+    "**phantom cfo calls echo worldwide**",
+    "2026-12-17-1"
   ],
   "links": [
-    "",
     "https://thehackernews.com/2026/11/trezor-confirms-hidden-hardware.html",
     "https://github.com/microsoft/agent",
     "",
@@ -101,9 +100,10 @@
     "https://www.verizon.com/business/resources/reports/dbir/2024/",
     "",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-17 08:45:21",
+  "last_updated": "2026-12-17 09:46:46",
   "posts": [
     {
       "id": "urn:li:share:7528784060236656640",
@@ -298,6 +298,17 @@
       "link": "",
       "content_preview": "**Floods turned phishing weapon**\n\nThe disaster-driven campaign dropped the **Sliver** C2 implant into Tibetan NGOs.  \nNot a typo.  \nNot a drill.  \nReal malware.  \nReal victims.\n\n**\u26a0\ufe0f THREAT OVERVIEW*",
       "posted_at": "2026-12-15 23:01:37",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7539264819904880640",
+      "title": "2026-12-17-1",
+      "link": "",
+      "content_preview": "**Phantom CFO calls echo worldwide**\n\n1.2M credentials stolen. 48 hours. $350M gone.\n\nTwelve banks bled out. Not because their firewalls failed. Because humans trusted a voice.\n\n**\u2705 THE THREAT BRIEF**",
+      "posted_at": "2026-12-17 09:46:46",
       "metrics": {
         "likes": 0,
         "comments": 0

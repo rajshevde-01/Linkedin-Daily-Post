@@ -34,7 +34,7 @@ from memory import search_memory, extract_keywords
 from history import add_to_history
 from generate_image import generate_post_image, generate_carousel_pdf
 
-def _call_groq_with_retries(prompt: str, temperature: float = 0.7) -> str:
+def _call_groq_with_retries(prompt: str, temperature: float = 0.7, min_length: int = 10) -> str:
     """Robust helper to call Groq with API key rotation and model fallbacks."""
     try:
         from groq import Groq
@@ -71,7 +71,7 @@ def _call_groq_with_retries(prompt: str, temperature: float = 0.7) -> str:
                         if msg and msg.content:
                             content = msg.content.strip()
                     
-                    if content and len(content) > 10:
+                    if content and len(content) >= min_length:
                         return content
                     else:
                         print(f"[WARN] Model {current_model} returned empty/null response (attempt {attempt+1}/{max_retries})")
@@ -302,7 +302,7 @@ Example Response: 2"""
 
     print("[INFO] Asking AI to pick the most engaging topic...")
     try:
-        answer = _call_groq_with_retries(scoring_prompt, temperature=0.1)
+        answer = _call_groq_with_retries(scoring_prompt, temperature=0.1, min_length=1)
         
         # Extract first digit found
         match = re.search(r'\d', answer)

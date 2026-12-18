@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**autonomous ransomware bots are real**",
     "**ransomware talks cost us minutes**",
     "**lambda functions became open doors**",
     "**firmware is your new perimeter.**",
@@ -49,10 +48,10 @@
     "2026-12-16-1",
     "**phantom cfo calls echo worldwide**",
     "2026-12-17-1",
-    "**firmware ghosts in the supply chain**"
+    "**firmware ghosts in the supply chain**",
+    "2026-12-18-1"
   ],
   "links": [
-    "https://github.com/microsoft/agent",
     "",
     "",
     "",
@@ -101,9 +100,10 @@
     "",
     "",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-18 08:40:21",
+  "last_updated": "2026-12-18 09:33:43",
   "posts": [
     {
       "id": "urn:li:share:7528784060236656640",
@@ -309,6 +309,17 @@
       "link": "",
       "content_preview": "**Phantom CFO calls echo worldwide**\n\n1.2M credentials stolen. 48 hours. $350M gone.\n\nTwelve banks bled out. Not because their firewalls failed. Because humans trusted a voice.\n\n**\u2705 THE THREAT BRIEF**",
       "posted_at": "2026-12-17 09:46:46",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7539623926155366400",
+      "title": "2026-12-18-1",
+      "link": "",
+      "content_preview": "**Firmware ghosts in the supply chain**  \nA malicious update in the **SiliconForge** FPGA line compromised over **1.2\u202fmillion** IoT endpoints, siphoning roughly **3\u202f%** of their outbound traffic in th",
+      "posted_at": "2026-12-18 09:33:43",
       "metrics": {
         "likes": 0,
         "comments": 0

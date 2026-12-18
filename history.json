@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**wallets shipped with spying chips**",
     "**autonomous ransomware bots are real**",
     "**ransomware talks cost us minutes**",
     "**lambda functions became open doors**",
@@ -49,10 +48,10 @@
     "**floods turned phishing weapon**",
     "2026-12-16-1",
     "**phantom cfo calls echo worldwide**",
-    "2026-12-17-1"
+    "2026-12-17-1",
+    "**firmware ghosts in the supply chain**"
   ],
   "links": [
-    "https://thehackernews.com/2026/11/trezor-confirms-hidden-hardware.html",
     "https://github.com/microsoft/agent",
     "",
     "",
@@ -101,9 +100,10 @@
     "",
     "",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-17 09:46:46",
+  "last_updated": "2026-12-18 08:40:21",
   "posts": [
     {
       "id": "urn:li:share:7528784060236656640",

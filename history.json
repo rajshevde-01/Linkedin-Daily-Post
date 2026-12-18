@@ -1,7 +1,5 @@
 {
   "titles": [
-    "**ransomware talks cost us minutes**",
-    "**lambda functions became open doors**",
     "**firmware is your new perimeter.**",
     "2026-11-18-1",
     "**supply chain cracks echo worldwide**",
@@ -49,11 +47,11 @@
     "**phantom cfo calls echo worldwide**",
     "2026-12-17-1",
     "**firmware ghosts in the supply chain**",
-    "2026-12-18-1"
+    "2026-12-18-1",
+    "**interview bait stole vaults**",
+    "2026-12-18-2"
   ],
   "links": [
-    "",
-    "",
     "",
     "",
     "",
@@ -101,21 +99,12 @@
     "",
     "",
     "",
-    ""
+    "",
+    "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
   ],
-  "last_updated": "2026-12-18 09:33:43",
+  "last_updated": "2026-12-18 23:07:10",
   "posts": [
-    {
-      "id": "urn:li:share:7528784060236656640",
-      "title": "2026-11-18-1",
-      "link": "",
-      "content_preview": "**Firmware is your new perimeter.**\n\nIt siphoned 12\u202fTB of telemetry. 4,200 edge routers. 48\u202fhours. Three continents hit by false\u2011positive cascades. Your validation pipeline is likely blind to this.\n\n*",
-      "posted_at": "2026-11-18 11:39:58",
-      "metrics": {
-        "likes": 0,
-        "comments": 0
-      }
-    },
     {
       "id": "urn:li:share:7529145874569043968",
       "title": "2026-11-19-1",
@@ -320,6 +309,17 @@
       "link": "",
       "content_preview": "**Firmware ghosts in the supply chain**  \nA malicious update in the **SiliconForge** FPGA line compromised over **1.2\u202fmillion** IoT endpoints, siphoning roughly **3\u202f%** of their outbound traffic in th",
       "posted_at": "2026-12-18 09:33:43",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7539745582324785152",
+      "title": "2026-12-18-2",
+      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "content_preview": "**Interview bait stole vaults**  \nThe attacker exfiltrated thousands of password records before rollback.  \nEver wondered how a \u201cfake job interview\u201d becomes a full\u2011blown credential heist?  \n\n**\u2705 THE B",
+      "posted_at": "2026-12-18 23:07:10",
       "metrics": {
         "likes": 0,
         "comments": 0

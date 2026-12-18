@@ -10,12 +10,34 @@ HISTORY_FILE = ROOT_DIR / "history.json"
 OUTPUT_DIR = ROOT_DIR
 POSTS_DIR = ROOT_DIR / "posts"
 
+def _pdf_safe(text: str) -> str:
+    """Sanitize text for built-in Latin-1 PDF fonts (helvetica) to prevent FPDFUnicodeEncodingException."""
+    if not text:
+        return ""
+    replacements = {
+        "\u2011": "-",
+        "\u2013": "-",
+        "\u2014": "-",
+        "\u2018": "'",
+        "\u2019": "'",
+        "\u201c": '"',
+        "\u201d": '"',
+        "\u2022": "*",
+        "\u2026": "...",
+        "\u202f": " ",
+        "\u00a0": " ",
+    }
+    for src, dst in replacements.items():
+        text = text.replace(src, dst)
+    return text.encode("latin-1", "ignore").decode("latin-1")
+
+
 class WeeklyDigestPDF(FPDF):
     def header(self):
         # Premium header with dark border and title
         self.set_font("helvetica", "B", 18)
         self.set_text_color(0, 81, 99) # Teal-ish
-        self.cell(0, 10, "📬 CYBERSECURITY WEEKLY DIGEST", ln=True, align="C")
+        self.cell(0, 10, "CYBERSECURITY WEEKLY DIGEST", ln=True, align="C")
         self.set_font("helvetica", "I", 10)
         self.set_text_color(100, 100, 100)
         today = datetime.now().strftime("%B %d, %Y")
@@ -72,12 +94,12 @@ def generate_weekly_pdf():
         pdf.set_font("helvetica", "B", 12)
         pdf.set_fill_color(240, 240, 240)
         engagement = post.get("metrics", {}).get("likes", 0) + post.get("metrics", {}).get("comments", 0)
-        pdf.cell(0, 10, f"#{i}: {post['title'].replace('**', '').upper()}", ln=True, fill=True)
+        pdf.cell(0, 10, _pdf_safe(f"#{i}: {post['title'].replace('**', '').upper()}"), ln=True, fill=True)
         
         # Stats
         pdf.set_font("helvetica", "", 10)
         pdf.set_text_color(0, 128, 0)
-        pdf.cell(0, 8, f"Engagement: {engagement} (👍 {post.get('metrics', {}).get('likes', 0)} / 💬 {post.get('metrics', {}).get('comments', 0)})", ln=True)
+        pdf.cell(0, 8, f"Engagement: {engagement} (Likes: {post.get('metrics', {}).get('likes', 0)} / Comments: {post.get('metrics', {}).get('comments', 0)})", ln=True)
         pdf.set_text_color(0, 0, 0)
         
         # Content Preview or Full Content (if MD exists)
@@ -90,14 +112,17 @@ def generate_weekly_pdf():
             
         if md_file and md_file.exists():
             content = md_file.read_text(encoding="utf-8")
-            # Basic cleanup of MD artifacts
-            content = content.replace("---", "").strip()
-            # Just take first 500 chars for digest
+            parts = content.split("---")
+            if len(parts) >= 3:
+                content = "---".join(parts[2:]).strip()
+            else:
+                content = content.strip()
+            # Just take first 600 chars for digest
             pdf.set_font("helvetica", "", 9)
-            pdf.multi_cell(0, 5, content[:600] + "...")
+            pdf.multi_cell(0, 5, _pdf_safe(content[:600] + "..."))
         else:
             pdf.set_font("helvetica", "I", 9)
-            pdf.multi_cell(0, 5, f"Summary: {post.get('content_preview', 'No content available.')}")
+            pdf.multi_cell(0, 5, _pdf_safe(f"Summary: {post.get('content_preview', 'No content available.')}"))
 
         pdf.ln(10)
 

@@ -1,6 +1,5 @@
 {
   "titles": [
-    "2026-11-18-1",
     "**supply chain cracks echo worldwide**",
     "2026-11-19-1",
     "**zero day on the nas**",
@@ -49,10 +48,10 @@
     "2026-12-18-1",
     "**interview bait stole vaults**",
     "2026-12-18-2",
-    "**stop patching after the breach.**"
+    "**stop patching after the breach.**",
+    "2026-12-19-1"
   ],
   "links": [
-    "",
     "",
     "",
     "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -101,9 +100,10 @@
     "",
     "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
     "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "https://www.verizon.com/business/resources/reports/dbir/2024",
     "https://www.verizon.com/business/resources/reports/dbir/2024"
   ],
-  "last_updated": "2026-12-19 08:24:21",
+  "last_updated": "2026-12-19 09:11:10",
   "posts": [
     {
       "id": "urn:li:share:7529145874569043968",
@@ -320,6 +320,17 @@
       "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
       "content_preview": "**Interview bait stole vaults**  \nThe attacker exfiltrated thousands of password records before rollback.  \nEver wondered how a \u201cfake job interview\u201d becomes a full\u2011blown credential heist?  \n\n**\u2705 THE B",
       "posted_at": "2026-12-18 23:07:10",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7539980636703555584",
+      "title": "2026-12-19-1",
+      "link": "https://www.verizon.com/business/resources/reports/dbir/2024",
+      "content_preview": "**Stop patching after the breach.**\n\nThat $12,300 Lambda outage? My fault.  \nMisconfigured IAM.  \nNo runtime scan.  \nCode ran.  \nData leaked.  \nWallet bled.\n\n**\u2705 SHIFT\u2011LEFT CAREER MAP**  \nShift\u2011Left i",
+      "posted_at": "2026-12-19 09:11:10",
       "metrics": {
         "likes": 0,
         "comments": 0

@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**firmware is your new perimeter.**",
     "2026-11-18-1",
     "**supply chain cracks echo worldwide**",
     "2026-11-19-1",
@@ -49,10 +48,10 @@
     "**firmware ghosts in the supply chain**",
     "2026-12-18-1",
     "**interview bait stole vaults**",
-    "2026-12-18-2"
+    "2026-12-18-2",
+    "**stop patching after the breach.**"
   ],
   "links": [
-    "",
     "",
     "",
     "",
@@ -101,9 +100,10 @@
     "",
     "",
     "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-    "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "https://www.verizon.com/business/resources/reports/dbir/2024"
   ],
-  "last_updated": "2026-12-18 23:07:10",
+  "last_updated": "2026-12-19 08:24:21",
   "posts": [
     {
       "id": "urn:li:share:7529145874569043968",

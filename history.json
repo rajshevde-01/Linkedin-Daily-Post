@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**supply chain cracks echo worldwide**",
     "2026-11-19-1",
     "**zero day on the nas**",
     "2026-11-20-1",
@@ -49,10 +48,10 @@
     "**interview bait stole vaults**",
     "2026-12-18-2",
     "**stop patching after the breach.**",
-    "2026-12-19-1"
+    "2026-12-19-1",
+    "**scan exposed dormant bug**"
   ],
   "links": [
-    "",
     "",
     "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
     "",
@@ -101,21 +100,11 @@
     "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
     "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
     "https://www.verizon.com/business/resources/reports/dbir/2024",
-    "https://www.verizon.com/business/resources/reports/dbir/2024"
+    "https://www.verizon.com/business/resources/reports/dbir/2024",
+    ""
   ],
-  "last_updated": "2026-12-19 09:11:10",
+  "last_updated": "2026-12-20 08:38:58",
   "posts": [
-    {
-      "id": "urn:li:share:7529145874569043968",
-      "title": "2026-11-19-1",
-      "link": "",
-      "content_preview": "**Supply chain cracks echo worldwide**  \nFour new CVEs now sit in the KEV catalog, confirming active exploitation across global networks.  \nAre we still treating firmware and AI model supply chains as",
-      "posted_at": "2026-11-19 11:37:41",
-      "metrics": {
-        "likes": 0,
-        "comments": 0
-      }
-    },
     {
       "id": "urn:li:share:7529508145241661440",
       "title": "2026-11-20-1",

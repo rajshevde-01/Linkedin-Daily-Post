@@ -1,6 +1,5 @@
 {
   "titles": [
-    "2026-11-19-1",
     "**zero day on the nas**",
     "2026-11-20-1",
     "**third\u2011party breach lit the market**",
@@ -49,10 +48,10 @@
     "2026-12-18-2",
     "**stop patching after the breach.**",
     "2026-12-19-1",
-    "**scan exposed dormant bug**"
+    "**scan exposed dormant bug**",
+    "2026-12-20-1"
   ],
   "links": [
-    "",
     "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
     "",
     "",
@@ -101,9 +100,10 @@
     "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
     "https://www.verizon.com/business/resources/reports/dbir/2024",
     "https://www.verizon.com/business/resources/reports/dbir/2024",
+    "",
     ""
   ],
-  "last_updated": "2026-12-20 08:38:58",
+  "last_updated": "2026-12-20 09:20:42",
   "posts": [
     {
       "id": "urn:li:share:7529508145241661440",
@@ -320,6 +320,17 @@
       "link": "https://www.verizon.com/business/resources/reports/dbir/2024",
       "content_preview": "**Stop patching after the breach.**\n\nThat $12,300 Lambda outage? My fault.  \nMisconfigured IAM.  \nNo runtime scan.  \nCode ran.  \nData leaked.  \nWallet bled.\n\n**\u2705 SHIFT\u2011LEFT CAREER MAP**  \nShift\u2011Left i",
       "posted_at": "2026-12-19 09:11:10",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7540345425497849856",
+      "title": "2026-12-20-1",
+      "link": "",
+      "content_preview": "**Scan exposed dormant bug**  \nThe internal security scan knocked Azure Storage servers offline across multiple regions, halting data pipelines for countless SaaS providers.  \nDid your shift\u2011left cont",
+      "posted_at": "2026-12-20 09:20:42",
       "metrics": {
         "likes": 0,
         "comments": 0

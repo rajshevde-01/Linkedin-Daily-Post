@@ -1,6 +1,5 @@
 {
   "titles": [
-    "2026-11-20-1",
     "**third\u2011party breach lit the market**",
     "2026-11-21-1",
     "**sap's net is leaking**",
@@ -49,10 +48,10 @@
     "2026-12-19-1",
     "**scan exposed dormant bug**",
     "2026-12-20-1",
-    "**zero\u2011day ransom note landed**"
+    "**zero\u2011day ransom note landed**",
+    "2026-12-21-1"
   ],
   "links": [
-    "",
     "",
     "",
     "",
@@ -101,9 +100,10 @@
     "https://www.verizon.com/business/resources/reports/dbir/2024",
     "",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-21 09:28:02",
+  "last_updated": "2026-12-21 10:31:09",
   "posts": [
     {
       "id": "urn:li:share:7529860978826719232",
@@ -320,6 +320,17 @@
       "link": "",
       "content_preview": "**Scan exposed dormant bug**  \nThe internal security scan knocked Azure Storage servers offline across multiple regions, halting data pipelines for countless SaaS providers.  \nDid your shift\u2011left cont",
       "posted_at": "2026-12-20 09:20:42",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7540725542589710336",
+      "title": "2026-12-21-1",
+      "link": "",
+      "content_preview": "**Zero\u2011day ransom note landed**\n\nAttackers encrypted 1.2 PB. Demanded $15M. We paid $3M.\n\n**\u2705 THE DEFENSE BRIEF**  \nYesterday, **LockBit\u20113.0** hit a logistics firm. They exploited **CVE\u20112026\u201112345** f",
+      "posted_at": "2026-12-21 10:31:09",
       "metrics": {
         "likes": 0,
         "comments": 0

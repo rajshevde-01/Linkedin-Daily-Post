@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**zero day on the nas**",
     "2026-11-20-1",
     "**third\u2011party breach lit the market**",
     "2026-11-21-1",
@@ -49,10 +48,10 @@
     "**stop patching after the breach.**",
     "2026-12-19-1",
     "**scan exposed dormant bug**",
-    "2026-12-20-1"
+    "2026-12-20-1",
+    "**zero\u2011day ransom note landed**"
   ],
   "links": [
-    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
     "",
     "",
     "",
@@ -101,21 +100,11 @@
     "https://www.verizon.com/business/resources/reports/dbir/2024",
     "https://www.verizon.com/business/resources/reports/dbir/2024",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-20 09:20:42",
+  "last_updated": "2026-12-21 09:28:02",
   "posts": [
-    {
-      "id": "urn:li:share:7529508145241661440",
-      "title": "2026-11-20-1",
-      "link": "",
-      "content_preview": "**Zero day on the NAS**  \nCISA just flagged **CVE\u20112024\u201110441** in Synology DSM, a flaw that lets adversaries exfiltrate up to 2\u202fTB of data within minutes.  \nAre you still treating known\u2011exploited CVEs",
-      "posted_at": "2026-11-20 11:37:13",
-      "metrics": {
-        "likes": 0,
-        "comments": 0
-      }
-    },
     {
       "id": "urn:li:share:7529860978826719232",
       "title": "2026-11-21-1",

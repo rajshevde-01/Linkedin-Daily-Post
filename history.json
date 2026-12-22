@@ -1,6 +1,5 @@
 {
   "titles": [
-    "2026-11-21-1",
     "**sap's net is leaking**",
     "2026-11-22-1",
     "**1.3m fans. zero encryption.**",
@@ -49,10 +48,10 @@
     "2026-12-20-1",
     "**zero\u2011day ransom note landed**",
     "2026-12-21-1",
-    "**iphone backup broke**"
+    "**iphone backup broke**",
+    "2026-12-22-1"
   ],
   "links": [
-    "",
     "",
     "",
     "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
@@ -101,9 +100,10 @@
     "",
     "",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-22 09:24:19",
+  "last_updated": "2026-12-22 10:10:29",
   "posts": [
     {
       "id": "urn:li:share:7530229092328284161",
@@ -320,6 +320,17 @@
       "link": "",
       "content_preview": "**Zero\u2011day ransom note landed**\n\nAttackers encrypted 1.2 PB. Demanded $15M. We paid $3M.\n\n**\u2705 THE DEFENSE BRIEF**  \nYesterday, **LockBit\u20113.0** hit a logistics firm. They exploited **CVE\u20112026\u201112345** f",
       "posted_at": "2026-12-21 10:31:09",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7541082729631764480",
+      "title": "2026-12-22-1",
+      "link": "",
+      "content_preview": "**iPhone backup broke**  \nThe **CVE-2026-145459** flaw scores **CVSS\u202f7.0**, enough to let an attacker execute code during a routine iCloud sync.  \nAre we still trusting mobile backups as a silent atta",
+      "posted_at": "2026-12-22 10:10:29",
       "metrics": {
         "likes": 0,
         "comments": 0

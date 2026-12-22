@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**third\u2011party breach lit the market**",
     "2026-11-21-1",
     "**sap's net is leaking**",
     "2026-11-22-1",
@@ -49,10 +48,10 @@
     "**scan exposed dormant bug**",
     "2026-12-20-1",
     "**zero\u2011day ransom note landed**",
-    "2026-12-21-1"
+    "2026-12-21-1",
+    "**iphone backup broke**"
   ],
   "links": [
-    "",
     "",
     "",
     "",
@@ -101,21 +100,11 @@
     "",
     "",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-21 10:31:09",
+  "last_updated": "2026-12-22 09:24:19",
   "posts": [
-    {
-      "id": "urn:li:share:7529860978826719232",
-      "title": "2026-11-21-1",
-      "link": "",
-      "content_preview": "**Third\u2011party breach lit the market**  \nThe leak forced **three** financial giants to publicly blame their vendors.  \n\n**\u2705 CAREER PATHWAY**  \nWhen **JPMorgan**, **Visa** and **Mastercard** point finge",
-      "posted_at": "2026-11-21 10:59:15",
-      "metrics": {
-        "likes": 0,
-        "comments": 0
-      }
-    },
     {
       "id": "urn:li:share:7530229092328284161",
       "title": "2026-11-22-1",

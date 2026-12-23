@@ -1,6 +1,5 @@
 {
   "titles": [
-    "2026-11-22-1",
     "**1.3m fans. zero encryption.**",
     "2026-11-24-1",
     "**firmware fell silent**",
@@ -49,10 +48,10 @@
     "2026-12-21-1",
     "**iphone backup broke**",
     "2026-12-22-1",
-    "**12gb gone in 4 minutes.**"
+    "**12gb gone in 4 minutes.**",
+    "2026-12-23-1"
   ],
   "links": [
-    "",
     "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
     "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
     "",
@@ -101,9 +100,10 @@
     "",
     "",
     "",
+    "https://www.securitynews.com/2026/12/22/serverless-breach-lambda",
     "https://www.securitynews.com/2026/12/22/serverless-breach-lambda"
   ],
-  "last_updated": "2026-12-23 09:01:53",
+  "last_updated": "2026-12-23 09:56:45",
   "posts": [
     {
       "id": "urn:li:share:7530988766694363136",
@@ -320,6 +320,17 @@
       "link": "",
       "content_preview": "**iPhone backup broke**  \nThe **CVE-2026-145459** flaw scores **CVSS\u202f7.0**, enough to let an attacker execute code during a routine iCloud sync.  \nAre we still trusting mobile backups as a silent atta",
       "posted_at": "2026-12-22 10:10:29",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7541441659763589120",
+      "title": "2026-12-23-1",
+      "link": "https://www.securitynews.com/2026/12/22/serverless-breach-lambda",
+      "content_preview": "**12GB gone in 4 minutes.**\n\nThe Lambda auto-scale killed the process. It didn't kill the threat.\n\n**\u2705 THE INCIDENT BRIEF**  \nLate Tuesday. Untrusted **API Gateway** request hits a **Lambda** function",
+      "posted_at": "2026-12-23 09:56:45",
       "metrics": {
         "likes": 0,
         "comments": 0

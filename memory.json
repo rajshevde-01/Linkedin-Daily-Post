@@ -713,5 +713,33 @@
       "lambda"
     ],
     "created_at": "2026-12-23 09:56:45"
+  },
+  {
+    "id": "urn:li:share:7541809747193360384",
+    "title": "2026-12-24-1",
+    "keywords": [
+      "knot",
+      "resolver",
+      "forgery",
+      "does",
+      "202612241",
+      "names",
+      "return",
+      "recursor",
+      "broken",
+      "threat",
+      "powerdns",
+      "authenticated",
+      "exist",
+      "answers",
+      "dont",
+      "bind",
+      "data",
+      "needs",
+      "just",
+      "signed",
+      "they"
+    ],
+    "created_at": "2026-12-24 10:19:24"
   }
 ]

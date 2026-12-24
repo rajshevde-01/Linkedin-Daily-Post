@@ -1,6 +1,5 @@
 {
   "titles": [
-    "2026-11-24-1",
     "**firmware fell silent**",
     "2026-11-25-1",
     "**drupal is bleeding out.**",
@@ -49,10 +48,10 @@
     "2026-12-22-1",
     "**12gb gone in 4 minutes.**",
     "2026-12-23-1",
-    "[needs data]"
+    "[needs data]",
+    "2026-12-24-1"
   ],
   "links": [
-    "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
     "",
     "",
     "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
@@ -101,9 +100,10 @@
     "",
     "https://www.securitynews.com/2026/12/22/serverless-breach-lambda",
     "https://www.securitynews.com/2026/12/22/serverless-breach-lambda",
+    "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
     "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
   ],
-  "last_updated": "2026-12-24 09:13:26",
+  "last_updated": "2026-12-24 10:19:24",
   "posts": [
     {
       "id": "urn:li:share:7530988766694363136",
@@ -331,6 +331,17 @@
       "link": "https://www.securitynews.com/2026/12/22/serverless-breach-lambda",
       "content_preview": "**12GB gone in 4 minutes.**\n\nThe Lambda auto-scale killed the process. It didn't kill the threat.\n\n**\u2705 THE INCIDENT BRIEF**  \nLate Tuesday. Untrusted **API Gateway** request hits a **Lambda** function",
       "posted_at": "2026-12-23 09:56:45",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7541809747193360384",
+      "title": "2026-12-24-1",
+      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "content_preview": "[NEEDS DATA]\n\n**Your DNS just signed a forgery.**\n\n**BIND**, **Knot Resolver**, and **PowerDNS Recursor** are broken.\n\nThey return authenticated answers for names that don\u2019t exist.\n\nDoes your threat i",
+      "posted_at": "2026-12-24 10:19:24",
       "metrics": {
         "likes": 0,
         "comments": 0

@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**1.3m fans. zero encryption.**",
     "2026-11-24-1",
     "**firmware fell silent**",
     "2026-11-25-1",
@@ -49,10 +48,10 @@
     "**iphone backup broke**",
     "2026-12-22-1",
     "**12gb gone in 4 minutes.**",
-    "2026-12-23-1"
+    "2026-12-23-1",
+    "[needs data]"
   ],
   "links": [
-    "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
     "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
     "",
     "",
@@ -101,9 +100,10 @@
     "",
     "",
     "https://www.securitynews.com/2026/12/22/serverless-breach-lambda",
-    "https://www.securitynews.com/2026/12/22/serverless-breach-lambda"
+    "https://www.securitynews.com/2026/12/22/serverless-breach-lambda",
+    "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
   ],
-  "last_updated": "2026-12-23 09:56:45",
+  "last_updated": "2026-12-24 09:13:26",
   "posts": [
     {
       "id": "urn:li:share:7530988766694363136",

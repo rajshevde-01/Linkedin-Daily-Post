@@ -1,6 +1,5 @@
 {
   "titles": [
-    "2026-11-25-1",
     "**drupal is bleeding out.**",
     "2026-11-26-1",
     "**juniper's backdoor just opened**",
@@ -49,10 +48,10 @@
     "2026-12-23-1",
     "[needs data]",
     "2026-12-24-1",
-    "**zero\u2011day on the appliance**"
+    "**zero\u2011day on the appliance**",
+    "2026-12-25-1"
   ],
   "links": [
-    "",
     "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
     "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
     "https://www.securityweek.com/critical-juniper-session",
@@ -101,9 +100,10 @@
     "https://www.securitynews.com/2026/12/22/serverless-breach-lambda",
     "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
     "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+    "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
     "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
   ],
-  "last_updated": "2026-12-25 09:22:30",
+  "last_updated": "2026-12-25 10:28:50",
   "posts": [
     {
       "id": "urn:li:share:7531338981175668737",
@@ -331,6 +331,17 @@
       "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
       "content_preview": "[NEEDS DATA]\n\n**Your DNS just signed a forgery.**\n\n**BIND**, **Knot Resolver**, and **PowerDNS Recursor** are broken.\n\nThey return authenticated answers for names that don\u2019t exist.\n\nDoes your threat i",
       "posted_at": "2026-12-24 10:19:24",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7542174508795904000",
+      "title": "2026-12-25-1",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "content_preview": "**Zero\u2011day on the appliance**  \n\nThe **CVE\u20112026\u2011107101** bypass is already being weaponized, giving threat actors a direct path to remote code execution on vulnerable **Trellix HX** units.  \n\n**\u2705 THE ",
+      "posted_at": "2026-12-25 10:28:50",
       "metrics": {
         "likes": 0,
         "comments": 0

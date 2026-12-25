@@ -741,5 +741,31 @@
       "they"
     ],
     "created_at": "2026-12-24 10:19:24"
+  },
+  {
+    "id": "urn:li:share:7542174508795904000",
+    "title": "2026-12-25-1",
+    "keywords": [
+      "threat",
+      "units",
+      "being",
+      "path",
+      "weaponized",
+      "giving",
+      "code",
+      "zeroday",
+      "appliance",
+      "direct",
+      "actors",
+      "cve2026107101",
+      "vulnerable",
+      "trellix",
+      "bypass",
+      "already",
+      "202612251",
+      "remote",
+      "execution"
+    ],
+    "created_at": "2026-12-25 10:28:50"
   }
 ]

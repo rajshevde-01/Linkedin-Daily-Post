@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**drupal is bleeding out.**",
     "2026-11-26-1",
     "**juniper's backdoor just opened**",
     "2026-11-27-1",
@@ -49,10 +48,10 @@
     "[needs data]",
     "2026-12-24-1",
     "**zero\u2011day on the appliance**",
-    "2026-12-25-1"
+    "2026-12-25-1",
+    "**the supply chain is bleeding.**"
   ],
   "links": [
-    "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
     "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
     "https://www.securityweek.com/critical-juniper-session",
     "https://www.securityweek.com/critical-juniper-session",
@@ -101,21 +100,11 @@
     "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
     "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
     "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-    "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    ""
   ],
-  "last_updated": "2026-12-25 10:28:50",
+  "last_updated": "2026-12-26 08:57:21",
   "posts": [
-    {
-      "id": "urn:li:share:7531338981175668737",
-      "title": "2026-11-25-1",
-      "link": "",
-      "content_preview": "**Firmware fell silent**  \nOur forensics team traced a silent backdoor to a compromised batch of **12\u202f%** of new IoT gateways shipped in Q3.  \nCould a rogue silicon die rewrite the incident response p",
-      "posted_at": "2026-11-25 12:52:19",
-      "metrics": {
-        "likes": 0,
-        "comments": 0
-      }
-    },
     {
       "id": "urn:li:share:7531695836104335360",
       "title": "2026-11-26-1",

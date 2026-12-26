@@ -1,6 +1,5 @@
 {
   "titles": [
-    "2026-11-26-1",
     "**juniper's backdoor just opened**",
     "2026-11-27-1",
     "**juniper's backdoor just got public**",
@@ -49,10 +48,10 @@
     "2026-12-24-1",
     "**zero\u2011day on the appliance**",
     "2026-12-25-1",
-    "**the supply chain is bleeding.**"
+    "**the supply chain is bleeding.**",
+    "2026-12-26-1"
   ],
   "links": [
-    "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
     "https://www.securityweek.com/critical-juniper-session",
     "https://www.securityweek.com/critical-juniper-session",
     "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
@@ -101,9 +100,10 @@
     "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
     "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
     "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "",
     ""
   ],
-  "last_updated": "2026-12-26 08:57:21",
+  "last_updated": "2026-12-26 09:55:59",
   "posts": [
     {
       "id": "urn:li:share:7531695836104335360",
@@ -331,6 +331,17 @@
       "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
       "content_preview": "**Zero\u2011day on the appliance**  \n\nThe **CVE\u20112026\u2011107101** bypass is already being weaponized, giving threat actors a direct path to remote code execution on vulnerable **Trellix HX** units.  \n\n**\u2705 THE ",
       "posted_at": "2026-12-25 10:28:50",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7542528632452427776",
+      "title": "2026-12-26-1",
+      "link": "",
+      "content_preview": "**The supply chain is bleeding.**\n\nA zero\u2011day vulnerability just tore through ScyllaDB\u2019s development, CI/CD, and production environments.  \nThis isn\u2019t a perimeter breach. It\u2019s an identity failure.  \n\n",
+      "posted_at": "2026-12-26 09:55:59",
       "metrics": {
         "likes": 0,
         "comments": 0

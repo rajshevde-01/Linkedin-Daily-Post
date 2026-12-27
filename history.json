@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**juniper's backdoor just opened**",
     "2026-11-27-1",
     "**juniper's backdoor just got public**",
     "2026-11-28-1",
@@ -49,10 +48,10 @@
     "**zero\u2011day on the appliance**",
     "2026-12-25-1",
     "**the supply chain is bleeding.**",
-    "2026-12-26-1"
+    "2026-12-26-1",
+    "**ai ransomware just broke singapore.**"
   ],
   "links": [
-    "https://www.securityweek.com/critical-juniper-session",
     "https://www.securityweek.com/critical-juniper-session",
     "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
     "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
@@ -101,21 +100,11 @@
     "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
     "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
     "",
-    ""
+    "",
+    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
   ],
-  "last_updated": "2026-12-26 09:55:59",
+  "last_updated": "2026-12-27 09:17:10",
   "posts": [
-    {
-      "id": "urn:li:share:7531695836104335360",
-      "title": "2026-11-26-1",
-      "link": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-      "content_preview": "**Drupal is bleeding out.**\n\nAttackers are weaponizing **CVE-2026-136716** right now. Unpatched sites face full takeover in hours. Your detection speed matters more than your patch cycle.\n\n**\u26a0\ufe0f TECHNI",
-      "posted_at": "2026-11-26 12:30:20",
-      "metrics": {
-        "likes": 0,
-        "comments": 0
-      }
-    },
     {
       "id": "urn:li:share:7532054695675215872",
       "title": "2026-11-27-1",

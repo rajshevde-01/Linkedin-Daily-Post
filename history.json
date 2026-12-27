@@ -1,6 +1,5 @@
 {
   "titles": [
-    "2026-11-27-1",
     "**juniper's backdoor just got public**",
     "2026-11-28-1",
     "**tokens are backdoors.**",
@@ -49,10 +48,10 @@
     "2026-12-25-1",
     "**the supply chain is bleeding.**",
     "2026-12-26-1",
-    "**ai ransomware just broke singapore.**"
+    "**ai ransomware just broke singapore.**",
+    "2026-12-27-1"
   ],
   "links": [
-    "https://www.securityweek.com/critical-juniper-session",
     "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
     "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
     "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
@@ -101,9 +100,10 @@
     "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
     "",
     "",
+    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
     "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
   ],
-  "last_updated": "2026-12-27 09:17:10",
+  "last_updated": "2026-12-27 10:14:48",
   "posts": [
     {
       "id": "urn:li:share:7532054695675215872",
@@ -331,6 +331,17 @@
       "link": "",
       "content_preview": "**The supply chain is bleeding.**\n\nA zero\u2011day vulnerability just tore through ScyllaDB\u2019s development, CI/CD, and production environments.  \nThis isn\u2019t a perimeter breach. It\u2019s an identity failure.  \n\n",
       "posted_at": "2026-12-26 09:55:59",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7542895753757847552",
+      "title": "2026-12-27-1",
+      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "content_preview": "**AI ransomware just broke Singapore.**\n\n1.1 million patients. One night. Total chaos.\n\nThe NHG Health breach wasn\u2019t a script kiddie. It was AI-assisted.\nThreat actors harvested **Electronic Health Re",
+      "posted_at": "2026-12-27 10:14:48",
       "metrics": {
         "likes": 0,
         "comments": 0

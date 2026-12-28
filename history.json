@@ -1,6 +1,5 @@
 {
   "titles": [
-    "2026-11-28-1",
     "**tokens are backdoors.**",
     "2026-11-29-1",
     "**passwords leaked. panic sets in.**",
@@ -49,10 +48,10 @@
     "2026-12-26-1",
     "**ai ransomware just broke singapore.**",
     "2026-12-27-1",
-    "**serverless dreams collapse in 45 minutes**"
+    "**serverless dreams collapse in 45 minutes**",
+    "2026-12-28-1"
   ],
   "links": [
-    "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
     "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
     "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
     "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
@@ -101,9 +100,10 @@
     "",
     "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
     "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "",
     ""
   ],
-  "last_updated": "2026-12-28 10:13:02",
+  "last_updated": "2026-12-28 11:27:08",
   "posts": [
     {
       "id": "urn:li:share:7532408661948841984",
@@ -331,6 +331,17 @@
       "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "content_preview": "**AI ransomware just broke Singapore.**\n\n1.1 million patients. One night. Total chaos.\n\nThe NHG Health breach wasn\u2019t a script kiddie. It was AI-assisted.\nThreat actors harvested **Electronic Health Re",
       "posted_at": "2026-12-27 10:14:48",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7543276344802144259",
+      "title": "2026-12-28-1",
+      "link": "",
+      "content_preview": "**Serverless dreams collapse in 45 minutes**  \nOur migration hit a **71%** misconfig error rate. Do we sacrifice agility for lock\u2011in?\n\n**\u2705 THE DEFENSE BRIEF**  \nI was reviewing a new **serverless lamb",
+      "posted_at": "2026-12-28 11:27:08",
       "metrics": {
         "likes": 0,
         "comments": 0

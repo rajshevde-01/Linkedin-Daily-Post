@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**juniper's backdoor just got public**",
     "2026-11-28-1",
     "**tokens are backdoors.**",
     "2026-11-29-1",
@@ -49,10 +48,10 @@
     "**the supply chain is bleeding.**",
     "2026-12-26-1",
     "**ai ransomware just broke singapore.**",
-    "2026-12-27-1"
+    "2026-12-27-1",
+    "**serverless dreams collapse in 45 minutes**"
   ],
   "links": [
-    "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
     "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
     "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
     "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
@@ -101,21 +100,11 @@
     "",
     "",
     "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    ""
   ],
-  "last_updated": "2026-12-27 10:14:48",
+  "last_updated": "2026-12-28 10:13:02",
   "posts": [
-    {
-      "id": "urn:li:share:7532054695675215872",
-      "title": "2026-11-27-1",
-      "link": "https://www.securityweek.com/critical-juniper-session",
-      "content_preview": "**Juniper's backdoor just opened**  \nWithin a day of the advisory, threat actors were already executing arbitrary commands as **root** on exposed routers worldwide.  \nAre we still treating network fir",
-      "posted_at": "2026-11-27 12:16:18",
-      "metrics": {
-        "likes": 0,
-        "comments": 0
-      }
-    },
     {
       "id": "urn:li:share:7532408661948841984",
       "title": "2026-11-28-1",

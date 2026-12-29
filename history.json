@@ -1,6 +1,5 @@
 {
   "titles": [
-    "2026-11-29-1",
     "**passwords leaked. panic sets in.**",
     "2026-11-30-1",
     "**your serverless migration is a security nightmare.**",
@@ -49,10 +48,10 @@
     "2026-12-27-1",
     "**serverless dreams collapse in 45 minutes**",
     "2026-12-28-1",
-    "**zero\u2011day ransom turned into a boardroom showdown**"
+    "**zero\u2011day ransom turned into a boardroom showdown**",
+    "2026-12-29-1"
   ],
   "links": [
-    "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
     "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
     "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
     "",
@@ -101,9 +100,10 @@
     "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
     "",
     "",
+    "",
     ""
   ],
-  "last_updated": "2026-12-29 09:54:20",
+  "last_updated": "2026-12-29 10:56:00",
   "posts": [
     {
       "id": "urn:li:share:7532773997995012096",
@@ -331,6 +331,17 @@
       "link": "",
       "content_preview": "**Serverless dreams collapse in 45 minutes**  \nOur migration hit a **71%** misconfig error rate. Do we sacrifice agility for lock\u2011in?\n\n**\u2705 THE DEFENSE BRIEF**  \nI was reviewing a new **serverless lamb",
       "posted_at": "2026-12-28 11:27:08",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7543630900375396352",
+      "title": "2026-12-29-1",
+      "link": "",
+      "content_preview": "**Zero\u2011day ransom turned into a boardroom showdown**  \nThe attackers demanded **$25\u202fmillion** and threatened to publish **12\u202fTB** of PHI unless paid within 48\u202fhours.  \n\n**\u2705 VAPT INSIGHTS**  \nLast week",
+      "posted_at": "2026-12-29 10:56:00",
       "metrics": {
         "likes": 0,
         "comments": 0

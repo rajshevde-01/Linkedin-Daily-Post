@@ -260,16 +260,16 @@ knowledge/
 | Metric | Value |
 |--------|-------|
 | 🗓️ Last Updated | 2026-12-30 |
-| 📝 Total Posts | 22 |
+| 📝 Total Posts | 21 |
 | 👍 Total Likes | 0 |
 | 💬 Total Comments | 0 |
-| 🔥 Active Days | 21 |
+| 🔥 Active Days | 20 |
 
 ### 🏆 Top Performing Posts
 
 | Post | Engagement |
 |------|------------|
-| 2026-11-29-1 | 0 |
 | 2026-11-30-1 | 0 |
 | 2026-12-10-1 | 0 |
+| 2026-12-11-1 | 0 |
 <!-- STATS_END -->

@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**passwords leaked. panic sets in.**",
     "2026-11-30-1",
     "**your serverless migration is a security nightmare.**",
     "**prng weakness opened the floodgates**",
@@ -49,10 +48,10 @@
     "**serverless dreams collapse in 45 minutes**",
     "2026-12-28-1",
     "**zero\u2011day ransom turned into a boardroom showdown**",
-    "2026-12-29-1"
+    "2026-12-29-1",
+    "**gemini 4 code vanished**"
   ],
   "links": [
-    "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
     "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
     "",
     "",
@@ -101,21 +100,11 @@
     "",
     "",
     "",
-    ""
+    "",
+    "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
   ],
-  "last_updated": "2026-12-29 10:56:00",
+  "last_updated": "2026-12-30 09:45:28",
   "posts": [
-    {
-      "id": "urn:li:share:7532773997995012096",
-      "title": "2026-11-29-1",
-      "link": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-      "content_preview": "**Tokens are backdoors.**\n\nSAP\u2019s source code is gone.\n\nBillions in contracts? Compromised.\n\nThe breach hit Nov 27, 2026.\n\nAttackers stole employee GitHub tokens.\n\nThey cloned the repo.\n\nThey modified ",
-      "posted_at": "2026-11-29 11:54:33",
-      "metrics": {
-        "likes": 0,
-        "comments": 0
-      }
-    },
     {
       "id": "urn:li:share:7533162164509900800",
       "title": "2026-11-30-1",

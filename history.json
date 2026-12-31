@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**prng weakness opened the floodgates**",
     "**plc control lost in seconds**",
     "**quantum panic is real**",
     "**build agents turned traitors**",
@@ -49,10 +48,10 @@
     "2026-12-29-1",
     "**gemini 4 code vanished**",
     "2026-12-30-1",
-    "**your mcp server is a backdoor.**"
+    "**your mcp server is a backdoor.**",
+    "2026-12-31-1"
   ],
   "links": [
-    "",
     "",
     "https://securityaffairs.com/204594/security/nsa-urges-immediate-move-to-post-quantum-cryptography.html",
     "",
@@ -101,9 +100,10 @@
     "",
     "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
     "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "",
     ""
   ],
-  "last_updated": "2026-12-31 09:46:05",
+  "last_updated": "2026-12-31 10:52:07",
   "posts": [
     {
       "id": "urn:li:share:7536853881176199168",
@@ -331,6 +331,17 @@
       "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
       "content_preview": "**Gemini 4 code vanished**  \nThey extracted the full **Gemini\u202f4 Hydrogen** and **Carbon** codebase during a 48\u2011hour window on Dec\u202f24\u201125.  \nHow many of our own testing sandboxes are truly isolated?  \n\n",
       "posted_at": "2026-12-30 10:42:46",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7544354696166072320",
+      "title": "2026-12-31-1",
+      "link": "",
+      "content_preview": "**Your MCP server is a backdoor.**\n\nThreat actors weaponize insecure MCP configs today.  \nAuditing AI agent permissions or hoping for the best?  \n\n---  \n\n**\u2705 THE THREAT**  \n15 years watching new tech ",
+      "posted_at": "2026-12-31 10:52:07",
       "metrics": {
         "likes": 0,
         "comments": 0

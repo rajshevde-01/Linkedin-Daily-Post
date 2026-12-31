@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**your serverless migration is a security nightmare.**",
     "**prng weakness opened the floodgates**",
     "**plc control lost in seconds**",
     "**quantum panic is real**",
@@ -49,10 +48,10 @@
     "**zero\u2011day ransom turned into a boardroom showdown**",
     "2026-12-29-1",
     "**gemini 4 code vanished**",
-    "2026-12-30-1"
+    "2026-12-30-1",
+    "**your mcp server is a backdoor.**"
   ],
   "links": [
-    "",
     "",
     "",
     "https://securityaffairs.com/204594/security/nsa-urges-immediate-move-to-post-quantum-cryptography.html",
@@ -101,21 +100,11 @@
     "",
     "",
     "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-    "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    ""
   ],
-  "last_updated": "2026-12-30 10:42:46",
+  "last_updated": "2026-12-31 09:46:05",
   "posts": [
-    {
-      "id": "urn:li:share:7533162164509900800",
-      "title": "2026-11-30-1",
-      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "content_preview": "**Passwords leaked. Panic sets in.**\n\nUsers saw unknown devices. Login floods hit.\nThe **pCloud Pass** breach exposed a fatal flaw.\nPerimeter-only thinking is dead.\n\n**\u2705 THE SHIFT\u2011LEFT RECAP**\nOur **S",
-      "posted_at": "2026-11-30 13:37:00",
-      "metrics": {
-        "likes": 0,
-        "comments": 0
-      }
-    },
     {
       "id": "urn:li:share:7536853881176199168",
       "title": "2026-12-10-1",

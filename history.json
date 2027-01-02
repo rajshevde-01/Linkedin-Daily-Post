@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**azure api creds vanished overnight**",
     "**battery line halted**",
     "**lambda breach unlocked**",
     "**nemesis hits .net hard.**",
@@ -49,7 +48,8 @@
     "2026-12-31-1",
     "**eight flaws. zero mercy.**",
     "2027-01-01-1",
-    "**ios 27 is under fire**"
+    "**ios 27 is under fire**",
+    "2027-01-02-1"
   ],
   "links": [
     "",
@@ -62,7 +62,6 @@
     "",
     "",
     "",
-    "",
     "https://www.verizon.com/business/resources/reports/dbir/2024/",
     "https://www.verizon.com/business/resources/reports/dbir/2024/",
     "",
@@ -101,9 +100,10 @@
     "",
     "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
     "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
     "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
   ],
-  "last_updated": "2027-01-02 09:30:10",
+  "last_updated": "2027-01-02 10:20:00",
   "posts": [
     {
       "id": "urn:li:share:7536853881176199168",
@@ -353,6 +353,17 @@
       "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
       "content_preview": "**Eight flaws. Zero mercy.**\n\nCISA just dumped **8** actively exploited CVEs into **KEV**. **Trellix HX**, **VMware vCenter**, **PaperCut**. Millions exposed. Ransomware is coming.\n\n**\u26a0\ufe0f THE DAMAGE**\n",
       "posted_at": "2027-01-01 11:01:02",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "urn:li:share:7545071388894789632",
+      "title": "2027-01-02-1",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "content_preview": "**iOS 27 is under fire**\n\nThe d0wnp0ur kit hijacks Safari.  \nNo click required.  \nRCE delivered silently.\n\nDevice-level defenses are failing.  \nThe vector lives in the browser.  \nPatch it or get breac",
+      "posted_at": "2027-01-02 10:20:00",
       "metrics": {
         "likes": 0,
         "comments": 0

@@ -1,6 +1,5 @@
 {
   "titles": [
-    "**build agents turned traitors**",
     "**azure api creds vanished overnight**",
     "**battery line halted**",
     "**lambda breach unlocked**",
@@ -49,10 +48,10 @@
     "**your mcp server is a backdoor.**",
     "2026-12-31-1",
     "**eight flaws. zero mercy.**",
-    "2027-01-01-1"
+    "2027-01-01-1",
+    "**ios 27 is under fire**"
   ],
   "links": [
-    "",
     "",
     "",
     "",
@@ -101,9 +100,10 @@
     "",
     "",
     "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-    "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
   ],
-  "last_updated": "2027-01-01 11:01:02",
+  "last_updated": "2027-01-02 09:30:10",
   "posts": [
     {
       "id": "urn:li:share:7536853881176199168",
